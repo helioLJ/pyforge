@@ -1,5 +1,7 @@
 # 🧱 Pyforge
 
+<img src="https://i.imgur.com/XU9FqCR.png" style="display: block; margin: 16px auto;" alt="Pyforge" width="400">
+
 **Pyforge** is a **modern FastAPI backend starter template** designed for **production-grade Python 3.14+** development.
 It's built with **clean architecture**, **async-first design**, and **developer experience** in mind — featuring **uv**, **Ruff**, **SQLAlchemy 2.0**, **Pydantic v2**, and **structured logging** out of the box.
 
