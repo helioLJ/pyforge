@@ -1,0 +1,37 @@
+[project]
+name = "pyforge"
+version = "0.1.0"
+description = "A clean FastAPI backend starter template"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]",
+    "uvicorn[standard]",
+    "sqlalchemy[asyncio]",
+    "aiosqlite",
+    "alembic",
+    "pydantic",
+    "pydantic-settings",
+    "email-validator",
+    "structlog",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest",
+    "pytest-asyncio",
+    "httpx",
+    "ruff",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+fix = true
+
+[tool.ruff.lint]
+extend-select = ["I", "TYP"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["src/app/tests"]
+asyncio_mode = "auto"
